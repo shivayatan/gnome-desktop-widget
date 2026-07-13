@@ -10,6 +10,7 @@ A draggable desktop widget for Ubuntu GNOME (Wayland) built with Python and GTK 
 - Quick notes pad with auto-save (📝 button)
 - Rotating haiku
 - Drag to reposition anywhere on the desktop
+- Pin on top / send to desktop toggle (top-right button)
 
 ## Requirements
 
@@ -20,6 +21,8 @@ A draggable desktop widget for Ubuntu GNOME (Wayland) built with Python and GTK 
 ```bash
 sudo apt install python3-gi python3-gi-cairo gir1.2-gtk-4.0
 ```
+
+`python3-gi-cairo` is required for the sparkline charts. The widget runs without it, but chart drawing will log cairo errors.
 
 - Optional (for NVIDIA GPU stats):
 
@@ -58,10 +61,12 @@ pkill -f "python widget.py"
 
 | Action | How |
 |---|---|
-| Move widget | Drag the `··· drag ···` bar, clock, date, or calendar |
+| Move widget | Drag the `··· drag ···` bar, clock, date, calendar, or haiku |
+| Pin / desktop | Top-right **📌** = pinned on top; **🖥️** = on desktop (below windows) |
 | View temperatures | Hover the 🌡️ button |
 | Open notes | Click 📝 — close with ✕ or `Escape` |
 | Notes storage | `~/.config/desktop-widget/notes.txt` |
+| Pin preference | `~/.config/desktop-widget/pinned.txt` |
 
 ## Project structure
 
